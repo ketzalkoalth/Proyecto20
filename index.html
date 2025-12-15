@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertidor de Temperatura</title>
+    <link rel="stylesheet" href="proyecto20.css">
+</head>
+<body>
+
+    <div class="converter-container">
+        <h2 class="title">Convertidor de Temperatura</h2>
+        <p class="subtitle">Introduce la temperatura, selecciona las unidades y convierte</p>
+
+        <form id="converter-form" class="form-container">
+            <div class="input-group">
+                <input type="number" id="temperature-input" value="0.00" step="0.01" required>
+
+                <select id="from-unit" required>
+                    <option value="" disabled selected>De Unidad</option>
+                    <option value="fahrenheit">Fahrenheit</option>
+                    <option value="celsius">Celsius</option>
+                    <option value="kelvin">Kelvin</option>
+                </select>
+
+                <select id="to-unit" required>
+                    <option value="" disabled selected>A Unidad</option>
+                    <option value="fahrenheit">Fahrenheit</option>
+                    <option value="celsius">Celsius</option>
+                    <option value="kelvin">Kelvin</option>
+                </select>
+
+                <button type="submit" id="convert-button" disabled>Convertir</button>
+            </div>
+        </form>
+
+        <p id="result-text" class="result-text"></p>
+    </div>
+
+    <script src="proyecto20.js"></script>
+</body>
+</html>
